@@ -1,0 +1,35 @@
+{
+  "geode": "6.2.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "id": "tunombre.coach",
+  "name": "Coach de Triggers",
+  "version": "v1.2.0",
+  "developer": "tunombre",
+  "description": "Un coach en el editor que explica o crea triggers",
+  "resources": {
+    "sprites": [
+      "resources/*.png"
+    ]
+  },
+  "dependencies": {
+    "geode.node-ids": ">=1.25.1"
+  },
+  "settings": {
+    "api-key": {
+      "type": "string",
+      "name": "API key de Gemini",
+      "description": "Sacala en aistudio.google.com",
+      "default": ""
+    },
+    "modelo": {
+      "type": "string",
+      "name": "Modelo",
+      "default": "gemini-3.5-flash-lite"
+    }
+  }
+}
